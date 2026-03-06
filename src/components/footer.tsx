@@ -1,4 +1,3 @@
-
 import Link from "next/link"
 import { Facebook, Twitter, Instagram, Linkedin, Mail, MapPin, Phone } from "lucide-react"
 
@@ -36,7 +35,7 @@ export function Footer() {
             <h4 className="font-headline font-semibold text-lg mb-6">Quick Links</h4>
             <ul className="space-y-3">
               <li><Link href="/about" className="text-white/70 hover:text-primary transition-colors text-sm">About Conference</Link></li>
-              <li><Link href="/speakers" className="text-white/70 hover:text-primary transition-colors text-sm">Keynote Speakers</Link></li>
+              <li><Link href="/#speakers" className="text-white/70 hover:text-primary transition-colors text-sm">Keynote Speakers</Link></li>
               <li><Link href="/timeline" className="text-white/70 hover:text-primary transition-colors text-sm">Conference Timeline</Link></li>
               <li><Link href="/submit" className="text-white/70 hover:text-primary transition-colors text-sm">Call for Papers</Link></li>
               <li><Link href="/register" className="text-white/70 hover:text-primary transition-colors text-sm">Registration</Link></li>

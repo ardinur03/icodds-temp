@@ -1,13 +1,12 @@
-
 import { HeroSection } from "@/components/sections/hero"
 import { PreviousStatsSection } from "@/components/sections/previous-stats"
 import { ScopesSection } from "@/components/sections/scopes"
+import { SpeakersSection } from "@/components/sections/speakers"
 import { AlignmentTool } from "@/components/alignment-tool"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import Image from "next/image"
 import { PlaceHolderImages } from "@/app/lib/placeholder-images"
-import { Calendar, Users, FileText, CheckCircle2 } from "lucide-react"
 
 export default function Home() {
   const posterImg = PlaceHolderImages.find(img => img.id === 'conference-poster')
@@ -34,6 +33,8 @@ export default function Home() {
       <PreviousStatsSection />
 
       <ScopesSection />
+
+      <SpeakersSection />
 
       {/* Overview & AI Tool Section */}
       <section className="py-24 bg-muted/30">

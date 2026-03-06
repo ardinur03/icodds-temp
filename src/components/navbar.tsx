@@ -1,9 +1,8 @@
-
 "use client"
 
 import * as React from "react"
 import Link from "next/link"
-import { Menu, ChevronDown, Laptop, Users, FlaskConical, Info, Calendar as CalendarIcon, Phone, Send } from "lucide-react"
+import { Menu, ChevronDown } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import {
   DropdownMenu,
@@ -12,12 +11,11 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
-import { cn } from "@/lib/utils"
 
 const navigation = [
   { name: "Home", href: "/" },
   { name: "About", href: "/about" },
-  { name: "Speakers", href: "/speakers" },
+  { name: "Speakers", href: "/#speakers" },
   { name: "Timeline", href: "/timeline" },
   {
     name: "Paper Submission",
@@ -61,7 +59,7 @@ export function Navbar() {
           {navigation.map((item) => (
             item.dropdown ? (
               <DropdownMenu key={item.name}>
-                <DropdownMenuTrigger className="flex items-center gap-1 text-sm font-medium hover:text-primary transition-colors">
+                <DropdownMenuTrigger className="flex items-center gap-1 text-sm font-medium hover:text-primary transition-colors outline-none">
                   {item.name} <ChevronDown className="h-4 w-4" />
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="end" className="w-56">
@@ -98,8 +96,8 @@ export function Navbar() {
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
-                <Menu className="h-6 w-6" />
                 <span className="sr-only">Toggle navigation menu</span>
+                <Menu className="h-6 w-6" />
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="w-[300px] sm:w-[400px]">
