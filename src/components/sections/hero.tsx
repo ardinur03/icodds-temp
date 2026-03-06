@@ -1,4 +1,3 @@
-
 import Image from "next/image"
 import { PlaceHolderImages } from "@/app/lib/placeholder-images"
 import { Button } from "@/components/ui/button"
@@ -6,10 +5,9 @@ import Link from "next/link"
 
 export function HeroSection() {
   const heroImg = PlaceHolderImages.find(img => img.id === 'hero-conference')
-  const hostImg = PlaceHolderImages.find(img => img.id === 'ebizmark-logo')
 
   return (
-    <section className="relative min-h-[90vh] flex items-center pt-10 pb-20 overflow-hidden">
+    <section className="relative min-h-[80vh] flex items-center pt-10 pb-20 overflow-hidden">
       {/* Background Decor */}
       <div className="absolute top-0 left-0 w-1/2 h-full bg-primary/5 skew-x-12 -translate-x-1/4 -z-10" />
       
@@ -54,28 +52,6 @@ export function HeroSection() {
             <p className="text-lg text-muted-foreground max-w-lg leading-relaxed">
               Advancing Digital Systems, Social Transformation, and Scientific Inquiry in the era of artificial intelligence.
             </p>
-          </div>
-
-          <div className="flex flex-col space-y-6">
-            <div className="flex items-center space-x-4">
-              <div className="p-3 bg-white rounded-xl shadow-sm border">
-                <p className="text-xs text-muted-foreground uppercase tracking-widest font-bold">Conference Date</p>
-                <p className="text-xl font-headline font-bold text-secondary">Thursday, 23 July 2026</p>
-              </div>
-              <div className="h-12 w-px bg-border" />
-              <div className="flex flex-col">
-                <p className="text-xs text-muted-foreground uppercase tracking-widest font-bold">Hosted by</p>
-                {hostImg && (
-                  <Image 
-                    src={hostImg.imageUrl} 
-                    alt="Ebizmark" 
-                    width={100} 
-                    height={40} 
-                    className="opacity-80 grayscale hover:grayscale-0 transition-all"
-                  />
-                )}
-              </div>
-            </div>
           </div>
 
           <div className="flex flex-wrap gap-4 pt-4">

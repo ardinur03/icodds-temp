@@ -1,4 +1,3 @@
-
 import { HeroSection } from "@/components/sections/hero"
 import { PreviousStatsSection } from "@/components/sections/previous-stats"
 import { ScopesSection } from "@/components/sections/scopes"
@@ -12,6 +11,7 @@ import { Countdown } from "@/components/countdown"
 
 export default function Home() {
   const posterImg = PlaceHolderImages.find(img => img.id === 'conference-poster')
+  const hostImg = PlaceHolderImages.find(img => img.id === 'ebizmark-logo')
 
   return (
     <div className="flex flex-col">
@@ -31,9 +31,32 @@ export default function Home() {
               </p>
             </div>
             
-            <div className="pt-4 border-t border-muted">
-              <p className="text-sm font-bold uppercase tracking-widest text-muted-foreground mb-8">Event Starts In</p>
-              <Countdown />
+            <div className="pt-8 border-t border-muted space-y-10">
+              <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
+                <div className="space-y-2">
+                  <p className="text-xs text-muted-foreground uppercase tracking-widest font-bold">Conference Date</p>
+                  <p className="text-2xl font-headline font-bold text-secondary">Thursday, 23 July 2026</p>
+                </div>
+                <div className="hidden md:block h-12 w-px bg-border" />
+                <div className="space-y-2">
+                  <p className="text-xs text-muted-foreground uppercase tracking-widest font-bold">Hosted by</p>
+                  {hostImg && (
+                    <Image 
+                      src={hostImg.imageUrl} 
+                      alt="Ebizmark" 
+                      width={1200} 
+                      height={80} 
+                      className="h-10 w-auto opacity-90 grayscale hover:grayscale-0 transition-all mx-auto"
+                      data-ai-hint="corporate logo"
+                    />
+                  )}
+                </div>
+              </div>
+
+              <div className="space-y-4">
+                <p className="text-sm font-bold uppercase tracking-widest text-muted-foreground">Event Starts In</p>
+                <Countdown />
+              </div>
             </div>
           </div>
         </div>
