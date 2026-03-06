@@ -1,4 +1,3 @@
-
 import Image from "next/image"
 import { PlaceHolderImages } from "@/app/lib/placeholder-images"
 import { Users, Globe, FileText, UserCheck, GraduationCap, Building2, UserCircle, Play } from "lucide-react"
@@ -22,7 +21,6 @@ export function PreviousStatsSection() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-3xl md:text-5xl font-headline font-bold">Take a Look Our Previous ICoDSS 2025!</h2>
-          <p className="text-white/60 text-lg max-w-2xl mx-auto">Reviewing the success of our second international conference which gathered minds from across the globe.</p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-16 items-center">
