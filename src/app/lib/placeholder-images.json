@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-conference",
+      "description": "Abstract digital network representing a global conference",
+      "imageUrl": "https://picsum.photos/seed/icodss-hero/1200/600",
+      "imageHint": "digital network"
+    },
+    {
+      "id": "previous-event",
+      "description": "Crowded conference hall with speakers and audience",
+      "imageUrl": "https://picsum.photos/seed/icodss-prev/800/450",
+      "imageHint": "conference hall"
+    },
+    {
+      "id": "speaker-1",
+      "description": "Professional academic speaker portrait",
+      "imageUrl": "https://picsum.photos/seed/speaker1/400/400",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "speaker-2",
+      "description": "Professional academic speaker portrait 2",
+      "imageUrl": "https://picsum.photos/seed/speaker2/400/400",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "conference-poster",
+      "description": "ICoDSS 2026 Official Poster CFA",
+      "imageUrl": "https://picsum.photos/seed/poster/800/1200",
+      "imageHint": "academic poster"
+    },
+    {
+      "id": "ebizmark-logo",
+      "description": "Ebizmark Host Logo",
+      "imageUrl": "https://picsum.photos/seed/ebizmark/200/80",
+      "imageHint": "corporate logo"
+    }
+  ]
+}
