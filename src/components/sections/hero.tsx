@@ -2,7 +2,6 @@
 import Image from "next/image"
 import { PlaceHolderImages } from "@/app/lib/placeholder-images"
 import { Button } from "@/components/ui/button"
-import { Countdown } from "@/components/countdown"
 import Link from "next/link"
 
 export function HeroSection() {
@@ -15,7 +14,7 @@ export function HeroSection() {
       <div className="absolute top-0 left-0 w-1/2 h-full bg-primary/5 skew-x-12 -translate-x-1/4 -z-10" />
       
       <div className="container mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
-        {/* Image Content (Now on the Left) */}
+        {/* Image Content (Left) */}
         <div className="relative animate-in fade-in zoom-in duration-1000 delay-200 order-2 lg:order-1">
           <div className="relative rounded-3xl overflow-hidden shadow-2xl border-8 border-white">
             {heroImg && (
@@ -38,7 +37,7 @@ export function HeroSection() {
           </div>
         </div>
 
-        {/* Text Content (Now on the Right) */}
+        {/* Text Content (Right) */}
         <div className="space-y-8 animate-in fade-in slide-in-from-right-8 duration-700 order-1 lg:order-2">
           <div className="inline-flex items-center space-x-2 bg-primary/10 border border-primary/20 px-4 py-1.5 rounded-full text-primary text-sm font-semibold">
             <span>3rd International Conference</span>
@@ -76,10 +75,6 @@ export function HeroSection() {
                   />
                 )}
               </div>
-            </div>
-
-            <div className="pt-4">
-              <Countdown />
             </div>
           </div>
 

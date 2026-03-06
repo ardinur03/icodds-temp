@@ -1,3 +1,4 @@
+
 import { HeroSection } from "@/components/sections/hero"
 import { PreviousStatsSection } from "@/components/sections/previous-stats"
 import { ScopesSection } from "@/components/sections/scopes"
@@ -7,6 +8,7 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import Image from "next/image"
 import { PlaceHolderImages } from "@/app/lib/placeholder-images"
+import { Countdown } from "@/components/countdown"
 
 export default function Home() {
   const posterImg = PlaceHolderImages.find(img => img.id === 'conference-poster')
@@ -18,14 +20,21 @@ export default function Home() {
       {/* Theme Highlight Section */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center space-y-8">
-            <h2 className="text-3xl md:text-5xl font-headline font-bold text-secondary leading-tight">
-              "Human-Centered AI for Shared Prosperity: Advancing Digital Systems, Social Transformation, and Scientific Inquiry"
-            </h2>
-            <div className="h-1.5 w-24 bg-primary mx-auto rounded-full" />
-            <p className="text-lg text-muted-foreground leading-relaxed">
-              ICoDSS 2026 brings together international experts to discuss the crucial role of human-centric design in artificial intelligence, ensuring that technological advancement leads to inclusive growth and scientific breakthroughs.
-            </p>
+          <div className="max-w-4xl mx-auto text-center space-y-12">
+            <div className="space-y-8">
+              <h2 className="text-3xl md:text-5xl font-headline font-bold text-secondary leading-tight">
+                "Human-Centered AI for Shared Prosperity: Advancing Digital Systems, Social Transformation, and Scientific Inquiry"
+              </h2>
+              <div className="h-1.5 w-24 bg-primary mx-auto rounded-full" />
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                ICoDSS 2026 brings together international experts to discuss the crucial role of human-centric design in artificial intelligence, ensuring that technological advancement leads to inclusive growth and scientific breakthroughs.
+              </p>
+            </div>
+            
+            <div className="pt-4 border-t border-muted">
+              <p className="text-sm font-bold uppercase tracking-widest text-muted-foreground mb-8">Event Starts In</p>
+              <Countdown />
+            </div>
           </div>
         </div>
       </section>
