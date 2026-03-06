@@ -26,9 +26,6 @@ export default function Home() {
                 "Human-Centered AI for Shared Prosperity: Advancing Digital Systems, Social Transformation, and Scientific Inquiry"
               </h2>
               <div className="h-1.5 w-24 bg-primary mx-auto rounded-full" />
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                ICoDSS 2026 brings together international experts to discuss the crucial role of human-centric design in artificial intelligence, ensuring that technological advancement leads to inclusive growth and scientific breakthroughs.
-              </p>
             </div>
             
             <div className="pt-8 border-t border-muted space-y-10">
